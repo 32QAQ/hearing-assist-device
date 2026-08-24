@@ -1,0 +1,39 @@
+# IDE and embedded build output
+Listings/
+Objects/
+**/Listings/
+**/Objects/
+*.obj
+*.o
+*.d
+*.crf
+*.map
+*.axf
+*.hex
+*.bin
+*.elf
+*.m51
+*.lst
+*.lnp
+*.htm
+*.uvopt
+*.uvgui*
+*.dbgconf
+*.Bak
+*.bak
+
+# Local caches and temporary files
+.vs/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.lock
+
+# Archives and installers
+*.rar
+*.zip
+*.7z
+*.iso
+*.exe
+
